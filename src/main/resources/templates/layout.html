@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Empresa XYZ</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        header { background: #eee; padding: 10px; font-weight: bold; }
+        .container { display: flex; }
+        nav { width: 200px; background: #f8f8f8; padding: 15px; }
+        main { flex: 1; padding: 15px; }
+        a { display: block; margin: 5px 0; text-decoration: none; }
+    </style>
+</head>
+<body>
+<header>
+    EMPRESA XYZ
+</header>
+<div class="container">
+    <nav>
+        <p>Menú principal</p>
+        <a th:href="@{/readers}">Readers</a>
+        <a th:href="@{/blogs}">Blogs</a>
+        <a th:href="@{/readers-blogs}">Readers por blog</a>
+        <a th:href="@{/logout}">Cerrar sesión</a>
+    </nav>
+    <main>
+        <div th:replace="~{::content}"></div>
+    </main>
+</div>
+</body>
+</html>
